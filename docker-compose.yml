@@ -1,0 +1,25 @@
+services:
+  app:
+    build: .
+    container_name: conversational-rag-app
+    depends_on:
+      - redis
+    env_file:
+      - .env
+    volumes:
+      - ./documents:/app/documents
+      - ./storage:/app/storage
+    stdin_open: true
+    tty: true
+
+  redis:
+    image: redis/redis-stack-server:latest
+    container_name: conversational-rag-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis_data:/data
+    
+
+volumes:
+  redis_data:
