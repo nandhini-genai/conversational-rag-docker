@@ -1,0 +1,33 @@
+# Conventional Commits — https://www.freecodecamp.org/news/how-to-write-better-git-commit-messages/
+# Format: <type>[optional scope]: <description>
+#
+# Types:
+#   feat     new feature
+#   fix      bug fix
+#   chore    changes unrelated to a fix/feature (e.g. dependencies)
+#   refactor neither fixes a bug nor adds a feature
+#   docs     documentation only
+#   style    formatting/whitespace, no meaning change
+#   test     add or correct tests
+#   perf     performance improvement
+#   ci       continuous integration
+#   build    build system or external dependencies
+#   revert   revert a previous commit
+#
+# Rules:
+#   - type and description in lowercase, imperative mood ("add ...", not "added ...")
+#   - no trailing punctuation on the subject line
+#   - subject line ideally <= 50 characters, body lines <= 72 characters
+#   - no filler words; explain what changed and why
+#
+# Enable locally:  git config commit.template .gitmessage
+# Delete this comment block before committing.
+#
+<type>[optional scope]: <description>
+
+# Optional body: why the change was needed and its effect.
+# Wrap at 72 characters.
+
+# Optional footer(s), e.g.:
+# BREAKING CHANGE: <description>
+# Closes #<issue>
