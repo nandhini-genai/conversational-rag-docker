@@ -184,6 +184,7 @@ def main():
 
         except Exception as error:
             print("Error:", error)
+            print("Hailing back to the main loop. Please try again.")
 
 
 if __name__ == "__main__":
